@@ -1,0 +1,19 @@
+// impulse-invaders.js (short)
+const c = document.getElementById("c"), ctx = c.getContext("2d");
+let W = c.width, H = c.height;
+
+let player = { x: W / 2, y: H - 35, w: 40, h: 8, s: 6 };
+let bullets = [], inv = [], score = 0, cd = 0;
+const keys = {}, g = 0.08;
+
+document.addEventListener("keydown", e => keys[e.code] = true);
+document.addEventListener("keyup", e => keys[e.code] = false);
+document.getElementById("restart").onclick = init;
+
+function spawn() {
+  inv.push({
+    x: Math.random() * (W - 30) + 15,
+    y: -30,
+    r: 14,
+    vx: (Math.random() - .5) * 1.5,
+    vy: Math.random() * .5,
