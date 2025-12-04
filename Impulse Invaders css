@@ -1,0 +1,14 @@
+/* impulse-invaders.css (short) */
+:root{--bg1:#081a2a;--bg2:#00121a;--accent:#0aa;--panel:#053047}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Inter,system-ui,Segoe UI,sans-serif;background:linear-gradient(180deg,var(--bg1),var(--bg2));color:#eaf6ff}
+#hud{width:min(92%,640px);margin:16px auto;text-align:center;display:flex;gap:12px;align-items:center;justify-content:space-between}
+#hud strong{font-size:1.05rem}
+#hud button{background:var(--accent);border:none;color:#002;padding:6px 10px;border-radius:8px;cursor:pointer;box-shadow:0 3px 0 rgba(0,0,0,0.15)}
+canvas{display:block;margin:8px auto;border:4px solid var(--panel);border-radius:10px;background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(0,0,0,0.06));max-width:100%;height:auto}
+#score{font-weight:700}
+@media (max-width:480px){
+  #hud{gap:8px;padding:0 6px;font-size:0.95rem}
+  #hud strong{font-size:0.98rem}
+  #hud button{padding:5px 8px;border-radius:6px}
+}
